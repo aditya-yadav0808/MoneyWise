@@ -1,402 +1,198 @@
-# 💰 MoneyWise – Personal Finance Management Application
+# 💰 MoneyWise – AWS Backup, Disaster Recovery & Business Continuity
 
-<div align="center">
+\<p align="center">   \<strong>A Cloud-Deployed Personal Finance Management Application with Cross-Region Backup and Disaster Recovery on AWS\</strong> \</p>
 
-## 💰 MoneyWise
-
-### Personal Finance Management & Expense Tracking System
-
-*Track your income, manage expenses, control budgets, and achieve your financial goals.*
-
-### Full-Stack Cloud-Based Financial Application with AWS Backup & Disaster Recovery
-
-<br/>
-
-![React](https://img.shields.io/badge/FRONTEND-REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Spring Boot](https://img.shields.io/badge/BACKEND-SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Java](https://img.shields.io/badge/LANGUAGE-JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-![AWS](https://img.shields.io/badge/CLOUD-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DATABASE-DYNAMODB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![Docker](https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/IAC-TERRAFORM-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-
-<br/>
-
-![Security](https://img.shields.io/badge/AUTHENTICATION-JWT-red?style=flat-square)
-![Backup](https://img.shields.io/badge/DISASTER_RECOVERY-AWS_BACKUP-orange?style=flat-square)
-![Purpose](https://img.shields.io/badge/PURPOSE-PERSONAL_FINANCE-2E8B57?style=flat-square)
-
-<br/>
-
-**Manage Your Money. Protect Your Data. Stay Resilient.**
-
-</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)" />   \<img src="[https://img.shields.io/badge/React-Frontend-blue?logo=react](https://img.shields.io/badge/React-Frontend-blue?logo=react)" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?logo=springboot)" />   \<img src="[https://img.shields.io/badge/DynamoDB-Database-blue?logo=amazondynamodb](https://img.shields.io/badge/DynamoDB-Database-blue?logo=amazondynamodb)" />   \<img src="[https://img.shields.io/badge/Disaster%20Recovery-Cross--Region-success](https://img.shields.io/badge/Disaster%20Recovery-Cross--Region-success)" /> \</p>
 
 ---
 
 ## 📌 Project Overview
 
-**MoneyWise** is a full-stack personal finance management application designed to help users manage their financial activities from a single platform.
+**MoneyWise** is a personal finance management application deployed on Amazon Web Services (AWS). It helps users manage their financial information while demonstrating cloud deployment, automated backup, data protection, and disaster recovery capabilities.
 
-The application enables users to track income and expenses, manage budgets, monitor savings goals, organize transactions, and manage recurring financial activities.
+The project focuses on building a reliable cloud architecture using AWS services and implementing a cross-region backup and restoration strategy to improve business continuity.
 
-MoneyWise uses React with Vite for the frontend, Java Spring Boot for the backend, and Amazon DynamoDB for database management.
-
-Docker Compose provides containerized local development, while Terraform supports AWS infrastructure provisioning.
-
-The project is also being extended with **AWS Backup, Disaster Recovery & Business Continuity** to protect financial data, improve application availability, and enable recovery during infrastructure failures.
-
-## ✨ Key Features
-
-### 👤 User Management & Authentication
-- User registration and login.
-- JWT-based authentication.
-- Role-based access control.
-- User profile management.
-- Password management.
-
-### 💸 Transaction Management
-- Add, update, delete and view transactions.
-- Track income and expenses.
-- Organize financial records.
-- Manage recurring transactions.
-
-### 📊 Budget Management
-- Create and manage budgets.
-- Monitor spending against budgets.
-- Track financial activities.
-
-### 🎯 Savings Goals
-- Create personal savings goals.
-- Monitor savings progress.
-- Manage financial targets.
-
-### 🏷️ Category Management
-- Organize income and expense categories.
-- Manage custom financial categories.
-- Support global application categories.
-
-### ⚙️ Administration
-- Admin and user roles.
-- Manage user accounts.
-- Configure application settings.
-- Maintain audit records.
-
----
-
-## 🛠️ Technology Stack
-
-| Layer | Technologies |
-|---|---|
-| Frontend | React, Vite, JavaScript |
-| Backend | Java, Spring Boot |
-| Database | Amazon DynamoDB |
-| Authentication | JWT |
-| Containerization | Docker, Docker Compose |
-| Infrastructure as Code | Terraform |
-| Cloud Platform | Amazon Web Services |
-| Version Control | Git, GitHub |
-
----
-
-## 🏗️ Application Architecture
-
-```text
-                  USERS
-                    |
-                    v
-            React + Vite Frontend
-                    |
-                    v
-              REST APIs
-                    |
-                    v
-           Spring Boot Backend
-                    |
-             JWT Authentication
-                    |
-                    v
-             Amazon DynamoDB
-                    |
-       ---------------------------
-       |           |             |
-   Users      Transactions    Budgets
-       |           |             |
-     Goals      Categories    Audit Logs
-```
-
-### Application Components
-
-- **Frontend:** React application providing the user interface.
-- **Backend:** Spring Boot REST APIs handling business logic and authentication.
-- **Database:** Amazon DynamoDB storing application and financial records.
-- **Docker:** Containerized application development and deployment.
-- **Terraform:** Infrastructure provisioning through Infrastructure as Code.
-
----
-
-## 🗄️ DynamoDB Database Design
-
-MoneyWise uses a DynamoDB single-table design with partition keys (`pk`) and sort keys (`sk`).
-
-| Partition Key | Sort Key | Purpose |
-|---|---|---|
-| USER#id | PROFILE | User information |
-| USER#id | TX#id | Financial transactions |
-| USER#id | BUD#id | Budget information |
-| USER#id | CAT#id | Financial categories |
-| USER#id | GOAL#id | Savings goals |
-| USER#id | REC#id | Recurring transactions |
-| EMAIL#email | LOCK | Unique email management |
-| GLOBAL | CONFIG | Application configuration |
-| GLOBAL | AUDIT#time#id | Audit records |
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-Install the following tools:
-
-- Git
-- Docker and Docker Compose
-- Node.js and npm
-- Java Development Kit (JDK 25)
-- Maven or Maven Wrapper
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/aditya-yadav0808/MoneyWise.git
-
-cd MoneyWise
-```
-
-### 2. Start Backend and DynamoDB Local
-
-```bash
-docker compose up --build
-```
-
-This starts:
-
-- Spring Boot Backend – Port 8080
-- DynamoDB Local – Port 8000
-
-### 3. Start Frontend
-
-Open another terminal:
-
-```bash
-cd Frontend/money-manager
-
-npm install
-
-npm run dev
-```
-
-### 4. Access the Application
-
-| Component | URL |
-|---|---|
-| Frontend | http://localhost:5173 |
-| Backend API | http://localhost:8080 |
-| DynamoDB Local | http://localhost:8000 |
-
-**Note:** Local DynamoDB uses in-memory storage, so data is cleared when the local database restarts.
-
----
-
-## 🔌 REST API Endpoints
-
-The application exposes REST APIs under `/api`.
-
-| HTTP Method | Endpoint | Description |
-|---|---|---|
-| POST | `/auth/register` | Register new user |
-| POST | `/auth/login` | Authenticate user |
-| GET | `/config` | Retrieve application settings |
-| GET | `/bootstrap` | Retrieve user application data |
-| PATCH | `/me` | Update user profile |
-| POST | `/me/password` | Change password |
-| PUT | `/me/notifications` | Update notification preferences |
-| POST / PUT / DELETE | `/transactions` | Manage transactions |
-| POST / PUT / DELETE | `/budgets` | Manage budgets |
-| POST / PUT / DELETE | `/savings-goals` | Manage savings goals |
-| POST / PUT / DELETE | `/recurring-transactions` | Manage recurring transactions |
-| POST / PUT / DELETE | `/categories` | Manage categories |
-| PATCH | `/admin/users/{id}` | Admin user management |
-| PUT | `/admin/config` | Update application configuration |
-
-Authenticated endpoints require a valid Bearer token.
-
----
-
-## ☁️ AWS Cloud Infrastructure
-
-MoneyWise is designed to run on AWS using scalable and secure cloud infrastructure.
-
-### AWS Services & Their Usage
-
-| AWS Service | Implementation |
-|---|---|
-| Amazon VPC | Secure cloud networking |
-| Public Subnets | Load balancer and NAT infrastructure |
-| Private Subnets | Backend EC2 instances |
-| Amazon EC2 | Host Spring Boot application |
-| Application Load Balancer | Distribute application traffic |
-| Auto Scaling | Maintain backend instance capacity |
-| Amazon S3 | Host frontend and store financial exports |
-| Amazon CloudFront | Frontend content delivery |
-| Amazon DynamoDB | Financial application database |
-| Amazon EBS | EC2 block storage |
-| EBS Snapshots | Volume backup and restoration |
-| Amazon EFS | Shared financial report storage |
-| AWS Backup | Centralized backup management |
-| Backup Vault | Store recovery points |
-| AWS KMS | Encryption and key management |
-| IAM | Identity and access management |
-| CloudWatch | Application and infrastructure monitoring |
-| CloudTrail | AWS activity auditing |
-| Amazon SNS | Backup and monitoring notifications |
-
----
-
-## 🔐 AWS Backup, Disaster Recovery & Business Continuity
-
-A major enhancement of MoneyWise is implementing a disaster recovery architecture to protect financial records and maintain business continuity.
-
-### 📦 Backup Strategy
-
-- Configure DynamoDB point-in-time recovery.
-- Configure AWS Backup plans and backup vaults.
-- Create EBS snapshots.
-- Configure AMI-based EC2 recovery.
-- Enable S3 versioning.
-- Configure S3 lifecycle policies.
-- Configure EFS backups where applicable.
-- Implement backup retention policies.
-- Configure cross-Region backup copies.
-
-### 🌍 Multi-Region Disaster Recovery Architecture
-
-| Environment | AWS Region |
-|---|---|
-| Primary Region | Mumbai – ap-south-1 |
-| Disaster Recovery Region | Hyderabad – ap-south-2 |
-
-### 🔄 Disaster Recovery Scenarios
-
-| Failure Scenario | Recovery Strategy |
-|---|---|
-| EC2 instance failure | Recover using AMI |
-| EBS volume failure | Restore EBS snapshot |
-| DynamoDB table deletion | Restore from backup |
-| Accidental transaction deletion | Point-in-time recovery |
-| S3 document deletion | Restore previous object version |
-| EFS availability issue | Restore and remount filesystem |
-| Primary Region failure | Recover using secondary Region backups |
-| Backup job failure | CloudWatch monitoring and SNS alerts |
-
-### 🎯 Recovery Objectives
-
-- **RPO – Recovery Point Objective:** Maximum acceptable data loss.
-- **RTO – Recovery Time Objective:** Maximum acceptable application downtime.
-
-Actual RPO and RTO will be measured through disaster recovery testing.
-
----
-
-## 📊 Monitoring & Security
-
-The project includes a roadmap for improving infrastructure visibility and security.
-
-- IAM roles and least-privilege permissions.
-- KMS encryption for supported AWS resources.
-- CloudWatch metrics and logs.
-- CloudWatch alarms.
-- CloudTrail activity auditing.
-- SNS email notifications.
-- AWS Backup job monitoring.
-- Regular disaster recovery testing.
-
----
-
-## 📂 Repository Structure
-
-```text
-MoneyWise/
-│
-├── Backend/
-│   └── MoneyManger/
-│       └── Spring Boot Application
-│
-├── Frontend/
-│   └── money-manager/
-│       └── React + Vite Application
-│
-├── infra/
-│   └── Terraform Infrastructure
-│
-├── docker-compose.yml
-│
-├── package-lock.json
-│
-└── README.md
-```
-
-Additional AWS backup, monitoring and disaster recovery documentation will be added during implementation.
-
----
-
-## 🔮 Future Enhancements
-
-- AWS production deployment.
-- Automated infrastructure provisioning using Terraform.
-- CI/CD pipeline integration.
-- Automated backup scheduling.
-- Cross-Region disaster recovery.
-- Disaster recovery automation.
-- CloudWatch monitoring and alerting.
-- Recovery testing and documentation.
-- Improved application availability and scalability.
-
----
+The primary infrastructure is deployed in the **Mumbai Region (ap-south-1)**, with disaster recovery backups maintained in the **Singapore Region (ap-southeast-1)**.
 
 ## 🎯 Project Objectives
 
-This project demonstrates practical knowledge of:
+- Deploy a full-stack application on AWS.
+- Host the frontend using Amazon S3.
+- Deploy the Spring Boot backend on Amazon EC2.
+- Use Amazon DynamoDB for application data storage.
+- Implement automated backups using AWS Backup.
+- Configure cross-region backup replication.
+- Restore database backups in a separate AWS region.
+- Validate restored data and measure recovery performance.
+- Design a disaster recovery strategy for business continuity.
 
-- Full-Stack Application Development.
-- Java and Spring Boot.
-- React and REST API integration.
-- Amazon DynamoDB.
-- AWS Cloud Infrastructure.
-- Docker and Containerization.
-- Terraform and Infrastructure as Code.
-- AWS Backup and Recovery.
-- Disaster Recovery and Business Continuity.
-- Cloud Monitoring and Security.
+## 🏗️ AWS Architecture
 
----
+### Primary Region – Mumbai (ap-south-1)
+
+- Amazon S3 – Frontend hosting.
+- Amazon EC2 – Spring Boot backend.
+- Amazon DynamoDB – Application database.
+- AWS Backup – Backup management and scheduling.
+
+### Disaster Recovery Region – Singapore (ap-southeast-1)
+
+- AWS Backup – Cross-region backup vault.
+- Amazon DynamoDB – Restored disaster recovery database.
+- Separate recovery environment planned for application failover.
+
+### Architecture Diagram
+
+```mermaid
+flowchart TB
+    U[Users] --> S3[Amazon S3 - React Frontend]
+    S3 --> EC2[Amazon EC2 - Spring Boot Backend]
+    EC2 --> DB[(DynamoDB - money-manager)]
+
+    DB --> AB[AWS Backup]
+    AB --> BV[Mumbai Backup Vault]
+    BV --> CP[Cross-Region Backup Copy]
+
+    CP --> DRV[Singapore DR Backup Vault]
+    DRV --> RDB[(Restored DynamoDB Table)]
+
+    style U fill:#dbeafe,stroke:#2563eb,color:#111827
+    style DB fill:#dcfce7,stroke:#16a34a,color:#111827
+    style RDB fill:#dcfce7,stroke:#16a34a,color:#111827
+    style CP fill:#fef3c7,stroke:#d97706,color:#111827
+```
+
+## 🛠️ Technology Stack
+
+| Category          | Technologies                 |
+| ----------------- | ---------------------------- |
+| Frontend          | React, JavaScript, HTML, CSS |
+| Backend           | Java, Spring Boot, Maven     |
+| Database          | Amazon DynamoDB              |
+| Cloud Platform    | AWS                          |
+| Frontend Hosting  | Amazon S3                    |
+| Backend Hosting   | Amazon EC2                   |
+| Backup            | AWS Backup                   |
+| Disaster Recovery | Cross-Region Backup          |
+| Operating System  | Amazon Linux 2023            |
+| Version Control   | Git and GitHub               |
+
+## ☁️ AWS Implementation
+
+### 1. Application Deployment
+
+- Built and deployed the React frontend.
+- Hosted frontend files using Amazon S3.
+- Built the Spring Boot backend using Maven.
+- Deployed the backend JAR on Amazon EC2.
+- Configured the application to use Amazon DynamoDB.
+
+### 2. AWS Backup Configuration
+
+- Created an AWS Backup vault in Mumbai.
+- Configured a daily backup plan.
+- Protected the DynamoDB application database.
+- Configured backup retention and recovery point management.
+
+### 3. Cross-Region Disaster Recovery
+
+- Created a destination backup vault in Singapore.
+- Configured cross-region backup copying.
+- Successfully copied the DynamoDB recovery point from Mumbai to Singapore.
+- Verified the recovery point in the destination backup vault.
+
+### 4. Database Restoration
+
+- Restored the Singapore recovery point into a separate DynamoDB table.
+- Verified the restored table status.
+- Compared source and restored database item counts.
+- Successfully verified 27 records in both databases.
+
+## 📊 Disaster Recovery Validation
+
+| Test                      | Result    |
+| ------------------------- | --------- |
+| Primary DynamoDB backup   | Completed |
+| Cross-region copy         | Completed |
+| Singapore recovery point  | Verified  |
+| DynamoDB restore          | Completed |
+| Restored table status     | ACTIVE    |
+| Restored records          | 27        |
+| Primary records           | 27        |
+| Restore job duration      | 4 minutes |
+| Full application failover | Planned   |
+
+### Recovery Metrics
+
+**Recovery Time Objective (RTO)**
+
+Observed AWS Backup restore job duration: **4 minutes**.
+
+This measures the database restore job, not the complete application recovery time.
+
+**Recovery Point Objective (RPO)**
+
+To be determined from the recovery point timestamp and the last successful source database write.
+
+## 🔄 Disaster Recovery Workflow
+
+1. Create database backups in the primary AWS region.
+2. Store recovery points in the Mumbai backup vault.
+3. Copy recovery points to the Singapore backup vault.
+4. Verify copied recovery points.
+5. Restore the recovery point in Singapore.
+6. Validate the restored database and records.
+7. Prepare the DR application infrastructure.
+8. Perform application failover testing.
+
+## 🔐 Security Considerations
+
+- Use IAM roles for EC2 access to AWS services.
+- Follow least-privilege IAM permissions.
+- Avoid storing AWS credentials in source code.
+- Keep application secrets outside GitHub.
+- Restrict access to backup resources.
+- Protect production data during restoration testing.
+
+## 📁 Repository Structure
+
+```text
+MoneyWise/
+├── Frontend/
+│   └── money-manager/
+├── Backend/
+│   └── MoneyManger/
+├── aws/
+│   ├── architecture/
+│   ├── backup/
+│   ├── disaster-recovery/
+│   └── screenshots/
+├── docs/
+├── .gitignore
+└── README.md
+```
+
+## 🚀 Future Enhancements
+
+- Complete Singapore application failover.
+- Deploy a separate Spring Boot backend in the DR region.
+- Configure frontend recovery in Singapore.
+- Implement automated recovery validation.
+- Measure complete application RTO and RPO.
+- Implement a documented disaster recovery runbook.
+- Automate infrastructure provisioning.
 
 ## 👨‍💻 Author
 
 **Aditya Yadav**
 
-- GitHub: [@aditya-yadav0808](https://github.com/aditya-yadav0808)
-- Project Repository: [MoneyWise](https://github.com/aditya-yadav0808/MoneyWise)
+Cloud & DevOps Engineer | AWS | CI/CD | Docker | Linux
+
+- GitHub: [aditya-yadav0808](https://github.com/aditya-yadav0808)
+- LinkedIn: [Aditya Yadav](https://linkedin.com/in/aditya-yadav-17b262290)
 
 ---
 
-<div align="center">
+\<p align="center">   ⭐ If you find this project useful, consider giving it a star! \</p>
 
-### 💰 MoneyWise
-
-**Manage Your Money. Protect Your Data. Stay Resilient.**
-
-⭐ If you find this project interesting, consider giving it a star!
-
-</div>
+\<p align="center">   \<strong>MoneyWise – Building Reliable Applications with AWS Cloud and Disaster Recovery.\</strong> \</p>
