@@ -1,8 +1,16 @@
 # 💰 MoneyWise – AWS Backup, Disaster Recovery & Business Continuity
 
-\<p align="center">   \<strong>A Cloud-Deployed Personal Finance Management Application with Cross-Region Backup and Disaster Recovery on AWS\</strong> \</p>
+<p align="center">
+  <strong>A Cloud-Deployed Personal Finance Management Application with Cross-Region Backup and Disaster Recovery on AWS</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)" />   \<img src="[https://img.shields.io/badge/React-Frontend-blue?logo=react](https://img.shields.io/badge/React-Frontend-blue?logo=react)" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?logo=springboot)" />   \<img src="[https://img.shields.io/badge/DynamoDB-Database-blue?logo=amazondynamodb](https://img.shields.io/badge/DynamoDB-Database-blue?logo=amazondynamodb)" />   \<img src="[https://img.shields.io/badge/Disaster%20Recovery-Cross--Region-success](https://img.shields.io/badge/Disaster%20Recovery-Cross--Region-success)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws" alt="AWS Cloud"/>
+  <img src="https://img.shields.io/badge/React-Frontend-blue?logo=react" alt="React"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?logo=springboot" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/DynamoDB-Database-blue?logo=amazondynamodb" alt="DynamoDB"/>
+  <img src="https://img.shields.io/badge/Disaster%20Recovery-Cross--Region-success" alt="Cross Region Disaster Recovery"/>
+</p>
 
 ---
 
