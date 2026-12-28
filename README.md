@@ -201,6 +201,10 @@ Cloud & DevOps Engineer | AWS | CI/CD | Docker | Linux
 
 ---
 
-\<p align="center">   ⭐ If you find this project useful, consider giving it a star! \</p>
+<p align="center">
+  ⭐ If you find this project useful, consider giving it a star!
+</p>
 
-\<p align="center">   \<strong>MoneyWise – Building Reliable Applications with AWS Cloud and Disaster Recovery.\</strong> \</p>
+<p align="center">
+  <strong>MoneyWise – Building Reliable Applications with AWS Cloud and Disaster Recovery.</strong>
+</p>
