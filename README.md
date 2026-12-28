@@ -85,6 +85,33 @@ flowchart TB
 | Operating System  | Amazon Linux 2023            |
 | Version Control   | Git and GitHub               |
 
+## 📸 Project Screenshots
+
+### Application Dashboard
+![Dashboard 1](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Dashboard-1.png)
+![Dashboard 2](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Dashboard-2.png)
+
+### Login & Authentication
+![Login Page](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/LoginPage.png)
+
+### Financial Reports
+![Report 1](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Report-1.png)
+![Report 2](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Report-2.png)
+
+### AWS Infrastructure & Deployment
+![EC2 Backend](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/EC2-Backend.png)
+![S3 Frontend](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/S3-frontend.png)
+![CloudFront](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Cloudfront.png)
+
+### Amazon DynamoDB
+![DynamoDB Tables](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Dynamodb-Tables.png)
+![DynamoDB Items](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Dynamodb-exploreItem.png)
+
+### AWS Backup & Disaster Recovery
+![Backup Vault](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/Backup-Vault.png)
+![Cross Region Copy](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/cross-region-copy.png)
+![DR Restore](https://github.com/aditya-yadav0808/MoneyWise/blob/main/Screenshots/dr-restore.png)
+
 ## ☁️ AWS Implementation
 
 ### 1. Application Deployment
